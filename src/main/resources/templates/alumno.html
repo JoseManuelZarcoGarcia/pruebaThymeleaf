@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+	<form th:action="@{/alumnos/guardar}" th:object="${alumno}" method="post">
+
+	    <label>Nombre:</label>
+	    <input type="text" th:field="*{nombre}"><br>
+	
+	    <label>Primer apellido:</label>
+	    <input type="text" th:field="*{apellido1}"><br>
+	
+	    <label>Segundo apellido:</label>
+	    <input type="text" th:field="*{apellido2}"><br>
+	
+	    <label>Fecha de nacimiento:</label>
+	    <input type="date" th:field="*{fechaNacimiento}"><br>
+	
+	    <label>DNI/NIF:</label>
+	    <input type="text" th:field="*{dni_nif}"><br>
+	
+	    <button type="submit">Guardar</button>
+
+	</form>
+
+</body>
+</html>
